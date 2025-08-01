@@ -1,0 +1,20 @@
+commands = {
+    "start"                       : "شروع ربات",
+    "get_age"                     : "سن",
+    "get_city"                    : "شهر",
+    "invalid_message"             : "پیام نامشخص",
+    "male_profile_picture"        : "عکس پروفایل آقایان",
+    "female_profile_picture"      : "عکس پروفایل خانم ها",
+    "get_gender"                  : "جنسیت",
+    "end_of_getting_info"         :"تنظیم پروفایل",
+    "loc_saved"                   :"موقغیت مکانی",
+    "change_user_photo"           :"تغییر عکس کاربر",
+    "main_page"                   :"صفحه اصلی",
+    "profile_photo_changed"       :"تغییر پروفایل کاربر",
+    "get_search_status"           :"وضعیت چت",
+    "close_the_chat"              :"بستن چت",
+    "exit_from_chat"              :"اتمام چت",
+    "please_wait"                 :"لصفا صبر کنید",
+    "accept_or_reject"            :"قبول یا رد درخواست چت",
+    "start_chat"                  :"شروع چت"
+}
